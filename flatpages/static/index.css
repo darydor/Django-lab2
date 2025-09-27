@@ -1,0 +1,48 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+}
+
+/* Шрифт с засечками для заголовка первого уровня */
+h1 {
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Размер шрифта для подзаголовков четвертого уровня */
+h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%; /* Таблица на 100% ширины экрана */
+}
+
+p {
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+ul, ol {
+    margin: 0;
+}
+
+table tr td {
+    padding: 5px;
+    border: 1px solid black;
+}
+
+table th {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+/* Стили для картинки */
+img {
+    height: 30px;
+    width: auto;
+    display: block;
+    margin: 10px 0;
+}
